@@ -2,7 +2,7 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
-import './App.css'
+import './styles/App.css'
 const response = await fetch("http://localhost:3000/api/metrics");
 const data = await response.json();
 
@@ -43,8 +43,6 @@ function App() {
         <p>Memory Free: {data.memory.free}gb</p>
         <p>Memory Usage percentage: {data.memory.percent}%</p>
         <p>Disk Usage: {data.disk}%</p>
-        
-        
       </div>
       
     </>
